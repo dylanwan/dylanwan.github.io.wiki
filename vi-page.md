@@ -4,21 +4,21 @@ zz - display the current line on the central of the page
 gg - move the cursor to the top of the file
 G - move the cursor to the end of the file
 
-return - move to the next line and have the cursor at the beginning of the line
-- (minus sign) - move the cursor up to the prior line at the beginning of the line
+1. return - move to the next line and have the cursor at the beginning of the line
+2. - (minus sign) - move the cursor up to the prior line at the beginning of the line
 
 return and - are good comparing to 
-j - move the cursor down to the next line at the relative same place in the line
-k - move the cursor up to the prior line at the same position within the line
+# j - move the cursor down to the next line at the relative same place in the line
+# k - move the cursor up to the prior line at the same position within the line
 
 j and k are useful if the file is in a structured format.
 
 jump multiple lines by entering a number then hit
 
-return
--
-j
-k
+# return
+# -
+# j
+# k
 
 You can also use ctrl-u (up) or ctrl-d (down)
 or ctrl-f (forward) or ctrl-b (backward)
