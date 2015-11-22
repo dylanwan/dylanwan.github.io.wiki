@@ -15,7 +15,7 @@ They do not change the cursor position in the text:
 
 These commands change the cursor to the beginning of the lines
 
-* z<CR>  move the cursor to the top and move the cursor to the beginning of the line
+* z\<CR\>  move the cursor to the top and move the cursor to the beginning of the line
    it does almost the same as zt
 * z.  move the text cursor is on to the center of the page and move the cursor to the beginning of the lines
    it does almost the same as zz
