@@ -3,15 +3,15 @@ Quickly move around:
 * gg - move the cursor to the top of the file
 * G - move the cursor to the end of the file
 
-1. <return> - move to the next line and have the cursor at the beginning of the line
+1. \<return\> - move to the next line and have the cursor at the beginning of the line
 2. - (minus sign) - move the cursor up to the prior line at the beginning of the line
-3. <space> - move one char forward
+3. \<space\> - move one char forward
 
 return and - are good comparing to 
 * j - move the cursor down to the next line at the relative same place in the line
 * k - move the cursor up to the prior line at the same position within the line
 
-j and k are useful if the file is in a structured format.
+j and k are useful if the file is in a structured format.  You can keep the cursor on the same position within the line.
 
 jump multiple lines by entering a number then hit
 
