@@ -1,4 +1,3 @@
-
 Quickly move around:
 
 * gg - move the cursor to the top of the file
