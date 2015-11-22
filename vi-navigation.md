@@ -1,4 +1,4 @@
-##  Useful navigation commands
+
 
 zz - display the current line on the central of the page
 gg - move the cursor to the top of the file
