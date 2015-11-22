@@ -5,7 +5,7 @@ Quickly move around:  These command "jump"
 
 Here are the movement keys - micro-movement
 
-1. \<return\> - move to the next line and have the cursor *at the beginning* of the line
+1. \<return\> or + (plus sign) - move to the next line and have the cursor *at the beginning* of the line
 2. - (minus sign) - move the cursor up to the prior line *at the beginning* of the line
 3. \<space\> - move one char forward
 
