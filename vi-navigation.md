@@ -40,6 +40,8 @@ Cursor movement within a line
 
 * f<char> - move the cursor to a specific char within the line
 * F<char> - move the cursor backward to a specific char within the same line
+* ; - search again
+* , - reverse the direction and search
 * w - move one word, word and word are separate by space or special char
 * W - move one word, word and word are separate by space only
 * b - move backward one word
