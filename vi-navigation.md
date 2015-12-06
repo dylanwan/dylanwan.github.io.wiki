@@ -36,6 +36,8 @@ The numbers of line moved is controlled by entering a number then hit the key
 13 gg - go to specific line. This command lets you to go to line 13
 an equivalent to this is to type ":13"
 
+Another way is to use 13G. G= Go. But you need to hit <Shift Key> + <g>.
+
 Cursor movement within a line
 
 * f<char> - move the cursor to a specific char within the line
@@ -49,7 +51,8 @@ Cursor movement within a line
 * e - to the end of a word
 * E - to the end of a wword
 
-the command w, e, b are frequently used in moving within a line but can be used to move out of a line, too.
+The command w, e, b are frequently used in moving within a line but can be used to move out of a line, too.
+To quickly move out, you can use } to move to the next paragraph.  { - back to the previous paragraph.
 
 Move the cursor within the screen
 
