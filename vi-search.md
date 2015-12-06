@@ -24,9 +24,9 @@ You do not need to re-enter the keyword, it will search based on the current ent
 
 It reuses the keyword entered last time.
 
-</ key> then <enter> or <? key> then <enter> = <N key>
+</ key> then <enter> or <? key> then <enter> = < N key>
 
-N is much easier. <Shift> + <n>
+N is much easier. < Shift > + < n >
 
 #### Cursor movement
 
