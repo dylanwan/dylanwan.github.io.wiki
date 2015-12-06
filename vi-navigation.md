@@ -18,25 +18,22 @@ j and k are useful if the file is in a structured format.  You can keep the curs
 
 jump multiple lines by entering a number then hit
 
-* 10 + return - move the cursor down ten lines
-* 10 + - (minus sign) - move the cursor up ten lines 
-* 10 + j
-* 10 + k
+* 10 and < return > - move the cursor down ten lines
+* 10 and - (minus sign) - move the cursor up ten lines 
+* 10 and j
+* 10 and k
 
 You can also use ctrl-u (up) or ctrl-d (down)
 or ctrl-f (forward) or ctrl-b (backward)
 
 The numbers of line moved is controlled by entering a number then hit the key
 
-10 \<return\>
-10 -
-10 j
-10 k
-
 13 gg - go to specific line. This command lets you to go to line 13
 an equivalent to this is to type ":13"
 
-Another way is to use 13G. G= Go. But you need to hit <Shift Key> + <g>.
+Another way is to use 13G. G = Go. But you need to hit < Shift Key > + < g >.
+I prefer gg.
+
 
 Cursor movement within a line
 
