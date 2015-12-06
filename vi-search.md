@@ -38,7 +38,7 @@ These help you to move to the starting point, before you start searching.
 * L - the bottom of the screen
 * { begin of the previous paragraph
 * } the begin of the next paragraph
-* <enter a number >, } - quickly move multiple paragraphs
+* < enter a number >, } - quickly move multiple paragraphs
 
 
 
