@@ -1,4 +1,4 @@
-### / - search forward
+#### / - search forward
 
 You just type / and enter the search keyboard and hit <enter>
 
