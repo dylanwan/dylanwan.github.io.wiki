@@ -54,6 +54,11 @@ Cursor movement within a line
 The command w, e, b are frequently used in moving within a line but can be used to move out of a line, too.
 To quickly move out, you can use } to move to the next paragraph.  { - back to the previous paragraph.
 
+* w, b, e - move by words
+* {, } - move by paragraphs
+* (, ) - move by sentences
+
+
 Move the cursor within the screen
 
 * H - highest line on the screen
