@@ -28,6 +28,11 @@ It reuses the keyword entered last time.
 
 N is much easier. < Shift > + < n >
 
+#### Search the current word
+
+use * to quickly move to the next place with the same word as the cursor is on
+use # to move back
+
 #### Cursor movement
 
 These help you to move to the starting point, before you start searching.
