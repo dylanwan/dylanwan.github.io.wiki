@@ -30,8 +30,8 @@ N is much easier. < Shift > + < n >
 
 #### Search the current word
 
-use * to quickly move to the next place with the same word as the cursor is on
-use # to move back
+* use \* to quickly move to the next place with the same word as the cursor is on
+* use \# to move back
 
 #### Cursor movement
 
