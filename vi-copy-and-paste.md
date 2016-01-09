@@ -8,7 +8,7 @@
 * yb - copy from the cursor back to the beginning of a word. it does NOT include the current cursor location.
 * y$ - copy from where the cursor is located until the end of the line 
 * y0 - copy backward from where the cursor is located to the beginning of the line, the current cursor location is not included. 
-* yf<char> - copy from where the cursor is located until the next <char>, including the character.
+* yf\<char\> - copy from where the cursor is located until the next <char>, including the character.
 
 * v - start highlight the char will be copied, and y to copy the text including where the cursor is located.
 * yG - send the text from where the cursor is located until the end of the file
