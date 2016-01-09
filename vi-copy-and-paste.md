@@ -11,6 +11,6 @@
 * yf\<char\> - copy from where the cursor is located until the next <char>, including the character.
 
 * v - start highlight the char will be copied, and y to copy the text including where the cursor is located.
-* yG - send the text from where the cursor is located until the end of the file
+* yG - send the text from the line where the cursor is located until the end of the file
 
 
